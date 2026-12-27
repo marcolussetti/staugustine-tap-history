@@ -15,18 +15,18 @@
     "price": 9.75
   },
   {
-    "number": 57,
+    "number": 56,
     "is_currently_available": true,
-    "name": "Choqlette Oatmeal Stout",
+    "name": "Reverie Hazy Pale Ale",
     "brewer": "Bomber Brewing",
     "brewer_location": "East Vancouver, British Columbia",
-    "specific_style": "Stout",
-    "general_style": "Stouts and Porters",
-    "alcohol_by_volume": 4.7,
-    "ibu": 28,
-    "colour": "#301800",
-    "remaining": 0.0,
-    "description": "This brew remains true to style with rich layers of roasted malts, velvety oats, deep dark chocolate and coffee notes. Dry hopped with cocoa husks and nibs.\r\n",
+    "specific_style": "Pale Ale",
+    "general_style": "Pale Ales and IPAs",
+    "alcohol_by_volume": 5.0,
+    "ibu": 25,
+    "colour": "#F0C030",
+    "remaining": 100.0,
+    "description": "With bright tropical fruit on the palate and a fluffy, pillowy body, Reverie is sure to keep your head in the clouds dreaming of summer.",
     "price": 8.75
   },
   {
@@ -40,7 +40,7 @@
     "alcohol_by_volume": 4.6,
     "ibu": 10,
     "colour": "#F0C030",
-    "remaining": 0.71,
+    "remaining": 100.0,
     "description": "A light, latin american cerveza type beer with a modern twist. This is a crisp, clean lager made with Mexican limes and world-renowned salt sourced from El Valle Salado.",
     "price": 8.75
   },
@@ -340,7 +340,7 @@
     "alcohol_by_volume": 5.0,
     "ibu": 40,
     "colour": "#F09000",
-    "remaining": 1.24,
+    "remaining": 100.0,
     "description": "Hoppy, sessionable juicy IPA. Hop aroma of pineappple, mango, peach, pear, and lime from Mosaic, Amarillo and Citra Cryo dryhop. Light crisp grainy malt flavour. Light ceamy mouthfeel from oats and wheat. Great combination of juicy, hoppy, and sessionable.\n",
     "price": 8.75
   },
