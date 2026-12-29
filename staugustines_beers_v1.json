@@ -280,7 +280,7 @@
     "alcohol_by_volume": 5.1,
     "ibu": 5,
     "colour": "#fd6d4d",
-    "remaining": 11.83,
+    "remaining": 100.0,
     "description": "Vibrant and empowering Tropical Hibiscus POG(passionfruit, orange, guava).",
     "price": 8.75
   },
@@ -445,7 +445,7 @@
     "alcohol_by_volume": 5.0,
     "ibu": 18,
     "colour": "#F0D830",
-    "remaining": 67.65,
+    "remaining": 100.0,
     "description": "Bavarian-style craft lager by Parallel 49.",
     "price": 8.25
   },
